@@ -1,0 +1,7 @@
+{
+  "appId": "com.janith.sleepcalc",
+    "appName": "SleepCalc",
+      "webDir": "dist",
+        "bundledWebRuntime": false
+        }
+        

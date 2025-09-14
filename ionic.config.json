@@ -1,0 +1,7 @@
+{
+  "name": "sleepcalc",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
